@@ -1,7 +1,4 @@
 
-
-
-Original file line number	Diff line number	Diff line change
 @@ -1,300 +1,274 @@
  <div align="center">
 
@@ -13,7 +10,7 @@ Original file line number	Diff line number	Diff line change
 <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=38&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=800&height=65&lines=HEY%2C+I'M+SMRITI+JHA.;I+BUILD.+I+LEARN.+I+EVOLVE." alt="Smriti Jha"/>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:35205F,100:087E8B&height=220&section=header&text=Smriti%20Jha&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20AI%20%26%20FULL-STACK%20DEVELOPER&descSize=15&descAlignY=58&animation=fadeIn" alt="Smriti Jha - Software Engineer"/>
-### SOFTWARE ENGINEER IN THE MAKING · AI ENTHUSIAST · DEVELOPER
+ SOFTWARE ENGINEER IN THE MAKING · AI ENTHUSIAST · DEVELOPER
 
 <br/>
 
