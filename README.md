@@ -1,46 +1,4 @@
-Skip to content
-Smriti123456789
-Smriti123456789
-Repository navigation
-Code
-Issues
-Pull requests
-1
- (1)
-Agents
-Actions
-Projects
-Wiki
-Security and quality
-Insights
-Settings
-Commit 42452d9
-Smriti123456789
-Smriti123456789
-authored
-yesterday
-Verified
-Revise README for clarity and branding
-Updated README to enhance personal branding and project descriptions.
-main
-1 parent 
-01b0384
- commit 
-42452d9
-1 file changed
 
-+149
--175
-Lines changed: 149 additions & 175 deletions
-File tree
-Filter files…
-README.md
-Search within code
- 
-‎README.md‎
-+149
--175
-Lines changed: 149 additions & 175 deletions
 
 
 Original file line number	Diff line number	Diff line change
