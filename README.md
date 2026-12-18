@@ -1,16 +1,24 @@
 &#x20;\<div align="center">
+
 \<!-- ═══════════════ HERO BANNER ═══════════════ -->
+
 \<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:35205F,100:087E8B&height=220&section=header&text=Smriti%20Jha&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20AI%20%26%20FULL-STACK%20DEVELOPER&descSize=15&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0B1020,45:35205F,100:087E8B\&height=220\&section=header\&text=Smriti%20Jha\&fontSize=58\&fontColor=FFFFFF\&fontAlignY=38\&desc=SOFTWARE%20ENGINEER%20%7C%20AI%20%26%20FULL-STACK%20DEVELOPER\&descSize=15\&descAlignY=58\&animation=fadeIn)" alt="Smriti Jha - Software Engineer"/>
+
 \<br/>
+
 \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=9B8CFF&center=true&vCenter=true&width=700&lines=Building+software%2C+one+commit+at+a+time.;Exploring+AI+and+intelligent+applications.;Turning+ideas+into+real-world+projects.;Learning.+Building.+Improving.+Repeating](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=19\&duration=2800\&pause=900\&color=9B8CFF\&center=true\&vCenter=true\&width=700\&lines=Building+software%2C+one+commit+at+a+time.;Exploring+AI+and+intelligent+applications.;Turning+ideas+into+real-world+projects.;Learning.+Building.+Improving.+Repeating)." alt="Animated introduction"/>
+
 \<br/>
+
 \<a href="[https://github.com/Smriti123456789](https://github.com/Smriti123456789)">
 &#x20; \<img src="[https://img.shields.io/badge/GitHub-Smriti123456789-171923?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Smriti123456789-171923?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
 \</a>
 \<a href="[https://leetcode.com/u/smriti-jha/](https://leetcode.com/u/smriti-jha/)">
 &#x20; \<img src="[https://img.shields.io/badge/LeetCode-My%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-My%20Profile-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" alt="LeetCode"/>
 \</a>
+
 \<br/>\<br/>
+
 *I don't just want to write code. I want to build things that matter.*
 
 \</div>
